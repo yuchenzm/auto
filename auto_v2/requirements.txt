@@ -1,0 +1,30 @@
+# 基础依赖
+pandas>=1.5.0
+selenium>=4.15.0
+webdriver-manager>=4.0.0
+undetected-chromedriver>=3.5.0
+openpyxl>=3.1.0
+
+# 图像处理和OCR
+opencv-python>=4.8.0
+Pillow>=10.0.0
+numpy>=1.24.0
+ddddocr>=1.4.7
+
+# HTTP请求和网络
+requests>=2.31.0
+urllib3>=2.0.0
+
+# 其他工具库
+xlrd>=2.0.0
+
+# 可选：代理支持
+PySocks>=1.7.1
+requests[socks]>=2.31.0
+
+# 可选：更好的用户代理轮换
+fake-useragent>=1.4.0
+
+# 可选：更强大的验证码识别
+pytesseract>=0.3.10
+easyocr>=1.7.0

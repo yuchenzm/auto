@@ -1,0 +1,131 @@
+{
+  "sites": {
+    "taobao": {
+      "login_url": "https://login.taobao.com/member/login.jhtml",
+      "username_selector": "#fm-login-id",
+      "password_selector": "#fm-login-password", 
+      "login_button_selector": "#fm-login-submit",
+      "success_indicators": ["my.taobao.com", "main", "member"],
+      "captcha_selectors": [".nc_iconfont", "#nc_1_n1z"],
+      "wait_time": 5,
+      "retry_count": 3
+    },
+    "tmall": {
+      "login_url": "https://login.tmall.com/",
+      "username_selector": "#fm-login-id",
+      "password_selector": "#fm-login-password",
+      "login_button_selector": ".fm-button",
+      "success_indicators": ["tmall.com", "main", "member"],
+      "captcha_selectors": [".nc_iconfont"],
+      "wait_time": 5,
+      "retry_count": 3
+    },
+    "jd": {
+      "login_url": "https://passport.jd.com/new/login.aspx",
+      "username_selector": "#loginname",
+      "password_selector": "#nloginpwd",
+      "login_button_selector": "#loginsubmit",
+      "success_indicators": ["jd.com", "home"],
+      "captcha_selectors": ["#JD_Verification1"],
+      "wait_time": 3,
+      "retry_count": 3
+    },
+    "default": {
+      "username_selectors": [
+        "input[type='text']",
+        "input[type='email']",
+        "input[name*='user']",
+        "input[name*='account']",
+        "input[name*='login']",
+        "input[name*='phone']",
+        "input[id*='user']",
+        "input[id*='account']",
+        "#username",
+        "#user",
+        "#account"
+      ],
+      "password_selectors": [
+        "input[type='password']",
+        "input[name*='pass']",
+        "input[name*='pwd']",
+        "input[id*='pass']",
+        "#password",
+        "#pass"
+      ],
+      "login_button_selectors": [
+        "button[type='submit']",
+        "input[type='submit']",
+        "button:contains('登录')",
+        "button:contains('Login')",
+        ".login-btn",
+        "#login",
+        "#submit"
+      ],
+      "captcha_selectors": [
+        "img[src*='captcha']",
+        "img[src*='verify']",
+        ".captcha img",
+        "#captcha-img"
+      ]
+    }
+  },
+  "settings": {
+    "implicit_wait": 10,
+    "explicit_wait": 15,
+    "retry_count": 3,
+    "delay_between_accounts": 3,
+    "max_login_attempts": 3,
+    "use_cookies": true,
+    "save_cookies": true,
+    "use_proxy": false,
+    "random_user_agent": true,
+    "human_like_behavior": true,
+    "window_size": {
+      "min_width": 1200,
+      "max_width": 1920,
+      "min_height": 800,
+      "max_height": 1080
+    },
+    "typing_speed": {
+      "min_delay": 0.05,
+      "max_delay": 0.15
+    },
+    "mouse_movement": {
+      "enabled": true,
+      "random_offset": 5
+    },
+    "captcha": {
+      "auto_solve": true,
+      "ocr_enabled": true,
+      "slider_enabled": true,
+      "manual_fallback": false
+    }
+  },
+  "proxy": {
+    "enabled": false,
+    "proxy_list": [
+      "http://proxy1:port",
+      "http://proxy2:port",
+      "socks5://proxy3:port"
+    ],
+    "rotation_enabled": true,
+    "test_url": "http://httpbin.org/ip"
+  },
+  "anti_detection": {
+    "stealth_mode": true,
+    "disable_images": false,
+    "disable_css": false,
+    "disable_javascript": false,
+    "random_viewport": true,
+    "fake_webgl": true,
+    "fake_canvas": true,
+    "remove_webdriver_property": true
+  },
+  "logging": {
+    "level": "INFO",
+    "save_to_file": true,
+    "log_file": "auto_login.log",
+    "max_log_size": "10MB",
+    "backup_count": 5
+  }
+}
